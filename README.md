@@ -11,7 +11,7 @@ Principal software engineer, software architect, and certified AI architect. I鈥
 **Languages I know** 路 `Go` `TypeScript` `Rust` `JavaScript` `C#` `C++` `Objective-C` `Java` `Python` `PHP` `SQL`<br />
 **Web** 路 `HTML` `CSS`
 
-:chile: Spanish (native) 路 :gb: English (C1) 路 :de: German (basic) 路 [CV](./2026.1_Eduardo_Uribe_CV.pdf)
+<img src="assets/profile/flag-cl.png" width="18" height="18" alt="Chile" /> Spanish (native) 路 <img src="assets/profile/flag-gb.png" width="18" height="18" alt="United Kingdom" /> English (C1) 路 <img src="assets/profile/flag-de.png" width="18" height="18" alt="Germany" /> German (basic) 路 [CV](./2026.1_Eduardo_Uribe_CV.pdf)
 
 **Open source** 路 [OpenGameTools](https://github.com/OpenDNDApps/OpenGameTools), a Unity toolkit for UI, events, and C# utilities.
 
